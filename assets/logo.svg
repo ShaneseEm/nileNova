@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="NileNova logo">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fe3ff"/>
+      <stop offset="1" stop-color="#1f8bff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fa9ff"/>
+      <stop offset="1" stop-color="#1b3fd8"/>
+    </linearGradient>
+  </defs>
+  <!-- left rising stroke -->
+  <polygon points="6,70 38,22 58,22 26,70" fill="url(#g2)"/>
+  <!-- middle descending stroke -->
+  <polygon points="38,22 58,22 82,58 62,58" fill="url(#g1)"/>
+  <!-- right rising stroke -->
+  <polygon points="62,58 94,10 114,10 82,58" fill="url(#g2)"/>
+  <!-- spark -->
+  <path d="M98 2 L100 8 L106 10 L100 12 L98 18 L96 12 L90 10 L96 8 Z" fill="#dff7ff"/>
+</svg>
